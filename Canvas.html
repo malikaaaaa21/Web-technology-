@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <h1>HTML5 Canvas </h1>
+        <canvas
+        id =  "Canvas"
+        width = "300" height = "150" style ="border: 1px solid red "
+    </canvas>
+    <script>
+        const canvas = document.getElementById("Canvas")
+        const ctx = canvas.getContext("3d")
+
+        ctx.fillStyle = "black"
+        ctx.fillRect(100,100,75,50);
+
+        ctx.beginPath();
+        ctx.arc(150,75,40,0,2 Math.PI *2);
+        ctx.fillStyle = "Red";
+        ctx.fill();
+
+    </script>
+    </body>
+</html>
